@@ -1,0 +1,12 @@
+/bin/
+*.exe
+*.pdb
+*.mp4
+*.size
+*.log
+*.txt
+*.psd
+*.sai*
+*.pem
+.env*
+.vs/
